@@ -1,0 +1,12 @@
+# python
+venv/
+__pycache__/
+*.pyc
+
+# misc
+.DS_Store
+
+# safety net: never track course-related material
+*[Ww]eek*
+*[Ww]k0*
+*[Mm]akers*[Cc]lub*
